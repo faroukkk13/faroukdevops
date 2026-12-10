@@ -13,8 +13,4 @@ public interface IEquipeService {
     List<Equipe> getEquipesByEntreprise(Long entrepriseId);
     Equipe assignEquipeToEntreprise(Long equipeId, Long entrepriseId);
     Equipe assignEquipeToProjet(Long equipeId, Long projetId);
-        public int testBug() {
-        String s = null;
-        return s.length();
-    }
 }
